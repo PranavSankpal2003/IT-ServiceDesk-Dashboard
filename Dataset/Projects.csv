@@ -1,0 +1,5 @@
+Project_ID,Project_Name,Client,Budget,Deadline,Project_Status
+P201,AI Chatbot,TCS,500000,2025-12-01,Running
+P202,HR Portal,Infosys,300000,2025-10-01,Testing
+P203,E-commerce App,Wipro,450000,2025-11-01,Development
+P204,Analytics Dashboard,Accenture,600000,2025-09-01,Planning

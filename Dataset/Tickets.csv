@@ -1,0 +1,6 @@
+Ticket_ID,Employee_ID,Project_ID,Priority,Status,Resolution_Time_Hours,Created_Date
+T001,E101,P201,High,Closed,5,2025-01-01
+T002,E102,P202,Medium,Open,12,2025-01-02
+T003,E103,P201,Critical,Closed,3,2025-01-03
+T004,E104,P203,Low,Closed,8,2025-01-04
+T005,E105,P204,High,In Progress,15,2025-01-05

@@ -1,0 +1,208 @@
+
+IT SERVICE DESK & EMPLOYEE PERFORMANCE DASHBOARD
+
+PROJECT OBJECTIVE
+The objective of this project is to develop an interactive Power BI dashboard for analyzing:
+- Employee performance
+- IT support ticket management
+- Department productivity
+- Project tracking
+- SLA achievement
+- Attendance and salary insights
+
+------------------------------------------------------------
+1) ATTENDANCE TABLE
+------------------------------------------------------------
+
+Table Name:
+Attendance
+
+Columns:
+- Employee_ID
+- Month
+- Attendance_Percentage
+- Working_Days
+- Leave_Days
+
+Example:
+Employee_ID,Month,Attendance_Percentage,Working_Days,Leave_Days
+E101,January,96,26,1
+E102,January,92,26,2
+
+------------------------------------------------------------
+2) DEPARTMENTS TABLE
+------------------------------------------------------------
+
+Table Name:
+Departments
+
+Columns:
+- Department
+- Manager
+- Target_Tickets
+- Department_Budget
+- Team_Size
+
+Example:
+Department,Manager,Target_Tickets,Department_Budget,Team_Size
+Development,Suresh Rao,120,500000,25
+Testing,Anjali Mehta,80,300000,15
+
+------------------------------------------------------------
+3) EMPLOYEES TABLE
+------------------------------------------------------------
+
+Table Name:
+Employees
+
+Columns:
+- Employee_ID
+- Employee_Name
+- Department
+- Role
+- Experience
+- Salary
+- Location
+- Joining_Date
+- Skill
+- Performance_Rating
+
+Example:
+Employee_ID,Employee_Name,Department,Role,Experience,Salary,Location,Joining_Date,Skill,Performance_Rating
+E101,Rahul Sharma,Development,Python Developer,3,65000,Pune,2022-01-10,Python,4.5
+
+------------------------------------------------------------
+4) PROJECTS TABLE
+------------------------------------------------------------
+
+Table Name:
+Projects
+
+Columns:
+- Project_ID
+- Project_Name
+- Client
+- Budget
+- Start_Date
+- Deadline
+- Project_Manager
+- Team_Size
+- Project_Status
+
+Example:
+Project_ID,Project_Name,Client,Budget,Start_Date,Deadline,Project_Manager,Team_Size,Project_Status
+P201,AI Chatbot,TCS,500000,2025-01-01,2025-12-01,Raj Sharma,10,Running
+
+------------------------------------------------------------
+5) TICKETS TABLE
+------------------------------------------------------------
+
+Table Name:
+Tickets
+
+Columns:
+- Ticket_ID
+- Employee_ID
+- Project_ID
+- Priority
+- Status
+- Resolution_Time_Hours
+- Created_Date
+- Ticket_Category
+- SLA_Status
+- Ticket_Source
+
+Example:
+Ticket_ID,Employee_ID,Project_ID,Priority,Status,Resolution_Time_Hours,Created_Date,Ticket_Category,SLA_Status,Ticket_Source
+T001,E101,P201,High,Closed,5,2025-01-01,Bug,Achieved,Email
+
+------------------------------------------------------------
+RELATIONSHIPS
+------------------------------------------------------------
+
+Departments
+      ↓
+Employees
+   ↙      ↘
+Attendance  Tickets
+                ↑
+             Projects
+
+------------------------------------------------------------
+DASHBOARD PAGES
+------------------------------------------------------------
+
+PAGE 1 — Ticket Analysis
+- Total Tickets
+- Open Tickets
+- Closed Tickets
+- Avg Resolution Time
+- SLA Achievement
+- Monthly Ticket Trend
+- Ticket Status Distribution
+- Department-wise Tickets
+- SLA Gauge
+
+PAGE 2 — Employee Performance
+- Employee-wise Ticket Count
+- Attendance Analysis
+- Top Performers
+- Salary Analysis
+- Department Productivity
+- Department Targets vs Actual
+- Avg Resolution Time by Department
+
+PAGE 3 — Project Analytics
+- Project Budget
+- Project Status
+- Client Analysis
+- Resolution Time Analysis
+- Department Performance
+
+------------------------------------------------------------
+IMPORTANT DAX MEASURES
+------------------------------------------------------------
+
+Total Tickets =
+COUNT(Tickets[Ticket_ID])
+
+Closed Tickets =
+CALCULATE(
+    COUNT(Tickets[Ticket_ID]),
+    Tickets[Status] = "Closed"
+)
+
+Open Tickets =
+CALCULATE(
+    COUNT(Tickets[Ticket_ID]),
+    Tickets[Status] = "Open"
+)
+
+Average Resolution Time =
+AVERAGE(Tickets[Resolution_Time_Hours])
+
+------------------------------------------------------------
+TECHNOLOGIES USED
+------------------------------------------------------------
+
+- Power BI
+- DAX
+- Power Query
+- CSV Files
+- Data Modeling
+- Dashboard Design
+
+------------------------------------------------------------
+SKILLS DEMONSTRATED
+------------------------------------------------------------
+
+- Data Visualization
+- KPI Reporting
+- Data Modeling
+- Relationship Building
+- Dashboard Storytelling
+- Business Intelligence
+- Analytical Thinking
+
+------------------------------------------------------------
+
